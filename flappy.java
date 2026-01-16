@@ -20,7 +20,7 @@ public class flappy {
 		frame.setResizable(false);
 		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		
-		mainMenu=new BackgroundPanel("C:\\Users\\shara\\OneDrive\\Desktop\\flappybirdbg.png");
+		mainMenu=new BackgroundPanel("");
 		mainMenu.setLayout(new GridBagLayout());
 		
 		GridBagConstraints gbc=new GridBagConstraints();
@@ -77,4 +77,5 @@ class BackgroundPanel extends JPanel {
             g.fillRect(0, 0, getWidth(), getHeight());
         }
     }
+
 }
