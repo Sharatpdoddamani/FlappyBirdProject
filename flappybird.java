@@ -73,10 +73,10 @@ public class flappybird extends JPanel implements ActionListener,KeyListener{
 		addKeyListener(this);
 		
 		//load image
-		backgroundImg=new ImageIcon("C:\\Users\\shara\\OneDrive\\Desktop\\flappybirdbg.png").getImage();		
-		birdImg=new ImageIcon("C:\\Users\\shara\\OneDrive\\Desktop\\flappybird.png").getImage();	
-		toppipeimg=new ImageIcon("C:\\Users\\shara\\OneDrive\\Desktop\\toppipe.png").getImage();	
-		bottompipeimg=new ImageIcon("C:\\Users\\shara\\OneDrive\\Desktop\\bottompipe.png").getImage();	     
+		backgroundImg=new ImageIcon("").getImage();		
+		birdImg=new ImageIcon("").getImage();	
+		toppipeimg=new ImageIcon("").getImage();	
+		bottompipeimg=new ImageIcon("").getImage();	     
 		
 		Bird = new bird(birdImg);
 		pipes=new ArrayList<Pipe>();
@@ -215,4 +215,5 @@ public class flappybird extends JPanel implements ActionListener,KeyListener{
 		
 	}
 }
+
 	
